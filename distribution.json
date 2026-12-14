@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "documentation_version": "0.1.0",
+  "prepared_date": "2026-12-14",
+  "record_type": "published_project_plan_and_source_file_status",
+  "token": {
+    "symbol": "RFT",
+    "network": "TON",
+    "standard": "Jetton",
+    "stated_total_supply_rft": "1000000000"
+  },
+  "community": {
+    "published_pool_rft": "700000000",
+    "published_supply_share_percent": 70,
+    "published_participant_cap": 300000,
+    "published_eligibility": [
+      "wallet_connection",
+      "face_verification",
+      "one_time_participation_payment"
+    ],
+    "published_participation_payment_ton": "0.5",
+    "planned_tge_utc": "2027-02-21T00:00:00Z",
+    "published_scoring_weights_percent": {
+      "mining": 30,
+      "missions": 20,
+      "activity": 15,
+      "referrals": 15,
+      "claim_history": 5,
+      "wallet_milestones": 5,
+      "account_tenure": 10
+    },
+    "published_vesting": {
+      "tge_unlock_percent": 50,
+      "remaining_unlock_percent": 50,
+      "monthly_installments": 6
+    },
+    "supplied_vesting_snapshot": {
+      "schema_version": 2,
+      "status": "NOT_PUBLISHED",
+      "message": "A final RFT allocation snapshot and an explicit vesting publish operation are required before proofs become available."
+    },
+    "final_snapshot_id": null,
+    "final_snapshot_at_utc": null,
+    "final_eligible_count": null,
+    "final_allocation_rft": null,
+    "merkle_root": null,
+    "claim_contract_address": null,
+    "verified_transfer_records": null
+  },
+  "partner_explorer": {
+    "url": "https://riftapp.click/audit/",
+    "snapshot_status_supported": "SEALED",
+    "scope": "partner_distribution_integrity",
+    "independent_smart_contract_audit": false,
+    "confirms_token_transfer": false
+  },
+  "verification": {
+    "live_production_checked": false,
+    "onchain_records_independently_verified": false
+  },
+  "sources": [
+    "https://riftapp.click/whitepaper/",
+    "https://riftapp.click/faq/",
+    "https://riftapp.click/audit/"
+  ]
+}
